@@ -1,3 +1,5 @@
+Interactive-Notebook:
+
 An AI sketchbook that reads your questions and your drawings.
 
 🌟 What it does
@@ -19,12 +21,8 @@ The Brain: Google’s gemini-3-flash-preview using multimodal vision.
 Logic: Converts your canvas pixels into a Base64 string and sends it to the cloud.
 
 🚀 Get it Running
-Want to mess around with it? Here’s the 2-minute setup:
-
 Clone it: git clone https://github.com/your-username/Interactive-Notebook.git
-
 Install: npm install
-
 Key it up: Create a .env file and drop your Gemini API key in there:
 
 Code snippet
